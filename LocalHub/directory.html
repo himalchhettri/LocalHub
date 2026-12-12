@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en-NP">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover local businesses across Kathmandu, Nepal.">
+    <title>Business Directory | LocalHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo">LocalHub<span>.</span></a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="nav-links">☰</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html" aria-current="page">Directory</a></li>
+                <li><a href="favourites.html">Favourites</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="list-business.html" class="btn">List Your Business</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+
+
+        <section class="page-banner">
+            <div class="container">
+                <h1>Explore Local Businesses</h1>
+                <p>Discover your favourite businesses and services across Kathmandu.</p>
+            </div>
+        </section>
+
+
+
+
+        <section class="directory-section">
+            <div class="container">
+
+
+
+                <form class="directory-filters" id="directory-filters">
+
+                    <div class="search-field">
+                        <label for="directory-search">Search Business</label>
+                        <input type="search" id="directory-search"
+                            placeholder="Enter business name">
+                    </div>
+
+                    <div class="search-field">
+                        <label for="category-filter">Category</label>
+                        <select id="category-filter">
+                            <option value="">All Categories</option>
+                            <option value="Restaurants">Restaurants</option>
+                            <option value="Cafes">Cafes</option>
+                            <option value="Shopping">Shopping</option>
+                            <option value="Health">Health &amp; Wellness</option>
+                            <option value="Services">Home Services</option>
+                            <option value="Fitness">Fitness</option>
+                        </select>
+                    </div>
+
+                    <div class="search-field">
+                        <label for="location-filter">Location</label>
+                        <select id="location-filter">
+                            <option value="">All Locations</option>
+                        </select>
+                    </div>
+
+                    <div class="search-field">
+                        <label for="sort-filter">Sort By</label>
+                        <select id="sort-filter">
+                            <option value="default">Default</option>
+                            <option value="rating">Highest Rating</option>
+                            <option value="name-asc">Name A-Z</option>
+                            <option value="name-desc">Name Z-A</option>
+                        </select>
+                    </div>
+
+                    <button type="reset" class="btn">Reset Filters</button>
+
+                </form>
+
+
+
+
+                <div class="directory-results">
+                    <h2>Business Listings</h2>
+                    <p id="results-count" aria-live="polite"></p>
+                </div>
+
+                <div class="business-grid" id="directory-businesses"></div>
+
+                <div id="no-results" class="empty-state" hidden>
+                    <h2>No businesses found</h2>
+                    <p>Try changing your search or filters.</p>
+                </div>
+
+                <noscript>Please enable JavaScript to browse business listings.</noscript>
+
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div>
+                <h2>LocalHub.</h2>
+                <p>Discover Local. Support Local.</p>
+                <p>Connecting communities across Kathmandu, Nepal.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="directory.html">Directory</a></p>
+                <p><a href="favourites.html">Favourites</a></p>
+            </div>
+
+            <div>
+                <h3>Information</h3>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="contact.html">Contact Us</a></p>
+                <p><a href="list-business.html">List Your Business</a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 LocalHub. All rights reserved.</p>
+            <p>Educational demonstration website. Business listings and ratings are fictional.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
