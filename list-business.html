@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-NP">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover how to list your local business on LocalHub.">
+
+    <title>List Your Business | LocalHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/data.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                LocalHub<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="favourites.html">Favourites</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>
+                    <a href="list-business.html"
+                       class="btn"
+                       aria-current="page">
+                        List Your Business
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+
+    <main id="main-content">
+
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>List Your Business</h1>
+                <p>Connect with your community and grow your business.</p>
+            </div>
+        </section>
+
+
+
+        <section class="listing-benefits">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Why List Your Business?</h2>
+                    <p>Help local customers discover your services.</p>
+                </div>
+
+                <div class="benefits-grid">
+
+                    <article class="benefit-card">
+                        <span aria-hidden="true">📈</span>
+                        <h3>Increase Visibility</h3>
+                        <p>Make your business easier to discover online.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span aria-hidden="true">👥</span>
+                        <h3>Reach Local Customers</h3>
+                        <p>Connect with customers across Kathmandu.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span aria-hidden="true">💰</span>
+                        <h3>Free Business Listing</h3>
+                        <p>Promote your business without listing fees.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="listing-section">
+            <div class="container">
+
+                <div class="listing-form-card">
+
+                    <h2>Business Registration Form</h2>
+
+                    <p>Complete the following details about your business.</p>
+
+                    <form id="listing-form" method="post">
+                        <noscript>Please enable JavaScript to use this demonstration form.</noscript>
+
+
+
+                        <fieldset class="form-section">
+
+                            <legend>Business Information</legend>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="business-name">
+                                        Business Name
+                                    </label>
+
+                                    <input type="text"
+                                           id="business-name"
+                                           name="business-name"
+                                           minlength="2"
+                                           placeholder="Enter business name"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="business-category">
+                                        Business Category
+                                    </label>
+
+                                    <select id="business-category"
+                                            name="business-category"
+                                            required>
+
+                                        <option value="">Select category</option>
+                                        <option value="Restaurants">Restaurants</option>
+                                        <option value="Cafes">Cafes</option>
+                                        <option value="Shopping">Shopping</option>
+                                        <option value="Health">Health &amp; Wellness</option>
+                                        <option value="Services">Home Services</option>
+                                        <option value="Fitness">Fitness</option>
+
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="business-location">
+                                        Business Location
+                                    </label>
+
+                                    <input type="text"
+                                           id="business-location"
+                                           name="business-location"
+                                           placeholder="e.g. Thamel, Kathmandu"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="business-hours">
+                                        Opening Hours
+                                    </label>
+
+                                    <input type="text"
+                                           id="business-hours"
+                                           name="business-hours"
+                                           placeholder="e.g. 9 AM - 5 PM"
+                                           required>
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+                                <label for="business-description">
+                                    Business Description
+                                </label>
+
+                                <textarea id="business-description"
+                                          name="business-description"
+                                          rows="5"
+                                          minlength="20"
+                                          maxlength="500"
+                                          placeholder="Tell us about your business"
+                                          required></textarea>
+                            </div>
+
+                        </fieldset>
+
+
+
+                        <fieldset class="form-section">
+
+                            <legend>Contact Information</legend>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="owner-name">
+                                        Owner Name
+                                    </label>
+
+                                    <input type="text"
+                                           id="owner-name"
+                                           name="owner-name"
+                                           placeholder="Enter owner name"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="owner-email">
+                                        Email Address
+                                    </label>
+
+                                    <input type="email"
+                                           id="owner-email"
+                                           name="owner-email"
+                                           placeholder="Enter email address"
+                                           required>
+                                </div>
+
+                            </div>
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="business-phone">
+                                        Phone Number
+                                    </label>
+
+                                    <input type="tel"
+                                           id="business-phone"
+                                           name="business-phone"
+                                           placeholder="Enter phone number"
+                                           pattern="[0-9+\(\) \-]{7,20}"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="business-website">
+                                        Website (Optional)
+                                    </label>
+
+                                    <input type="url"
+                                           id="business-website"
+                                           name="business-website"
+                                           placeholder="https://example.com">
+                                </div>
+
+                            </div>
+
+                        </fieldset>
+
+
+
+
+                        <div class="form-note">
+                            This is an educational demonstration form.
+                            Please use fictional information only.
+                            Your information will not be submitted or stored.
+                        </div>
+
+                        <div class="agreement-group">
+
+                            <input type="checkbox"
+                                   id="listing-agreement"
+                                   name="listing-agreement"
+                                   required>
+
+                            <label for="listing-agreement">
+                                I understand that this is a demonstration
+                                and no real business listing will be created.
+                            </label>
+
+                        </div>
+
+                        <button type="submit" class="btn" disabled>
+                            Submit Business Listing
+                        </button>
+
+                        <p id="listing-success"
+                           class="form-success"
+                           role="status"
+                           hidden>
+                            Thank you! Your demonstration business
+                            registration has been completed successfully.
+                            No actual listing has been created.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <section class="cta">
+            <div class="container">
+
+                <h2>Need Help?</h2>
+
+                <p>Contact us for more information about LocalHub.</p>
+
+                <a href="contact.html" class="btn">
+                    Contact Us
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h2>LocalHub.</h2>
+                <p>Discover Local. Support Local.</p>
+                <p>Connecting communities across Kathmandu, Nepal.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="directory.html">Directory</a></p>
+                <p><a href="favourites.html">Favourites</a></p>
+            </div>
+
+            <div>
+                <h3>Information</h3>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="contact.html">Contact Us</a></p>
+                <p><a href="list-business.html">List Your Business</a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 LocalHub. All rights reserved.</p>
+            <p>
+                Educational demonstration website.
+                Business listings and ratings are fictional.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
